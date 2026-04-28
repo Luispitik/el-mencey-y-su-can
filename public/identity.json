@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "Organization"],
+  "name": "Ortomascotas El Mencey y Su Can",
+  "alternateName": "El Mencey y Su Can",
+  "description": "Fabricante de ortopedia canina a medida en Santa Cruz de Tenerife. Sillas de ruedas, prótesis, arneses y protectores para perros con problemas de movilidad.",
+  "slogan": "Porque su libertad no tiene precio.",
+  "url": "https://el-mencey-y-su-can.vercel.app",
+  "telephone": "+34 633 835 262",
+  "email": "Elmenceyysucan@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Ctra General del Sur KM8",
+    "addressLocality": "Santa Cruz de Tenerife",
+    "addressRegion": "Canarias",
+    "postalCode": "38107",
+    "addressCountry": "ES"
+  },
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Tenerife" },
+    { "@type": "AdministrativeArea", "name": "Canarias" }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "14:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "16:00",
+      "closes": "19:00"
+    }
+  ],
+  "knowsAbout": [
+    "Ortopedia canina",
+    "Sillas de ruedas para perros",
+    "Prótesis canina",
+    "Órtesis canina",
+    "Arneses de soporte",
+    "Rehabilitación canina",
+    "Displasia de cadera",
+    "Hernias discales perro",
+    "Amputaciones perros"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Catálogo Ortomascotas y Su Can",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Sillas de ruedas personalizadas",
+          "description": "Para perros con displasia, hernias discales o amputaciones. Fabricación propia con marco de aluminio aeronáutico y ajuste por modelo 3D."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Prótesis y órtesis caninas",
+          "description": "Férulas y extremidades artificiales con termoplástico flexible certificado médico. Validación con el veterinario de referencia."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Arneses de soporte",
+          "description": "Diseñados para que el cuidador ayude a levantar al perro sin lesionarse. Asas ergonómicas y distribución de peso anatómica."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Protectores y botas",
+          "description": "Suela antideslizante, cierre seguro y recambios por unidad. Para rehabilitación y protección de articulaciones."
+        }
+      }
+    ]
+  }
+}
